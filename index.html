@@ -338,8 +338,31 @@
               <!-- Top Window Bar -->
               <div class="mb-5 flex items-center justify-between border-b border-slate-800 pb-4">
                 <div class="flex items-center gap-2.5">
-                  <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 text-navy-950 font-english font-extrabold text-sm">
-                    Q
+                  <div class="flex h-9 w-9 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-slate-700/60 bg-[#0c1220] shadow-md">
+                    <svg class="h-9 w-9" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <rect width="100" height="100" rx="22" fill="#0c1220" />
+                      <!-- Segmented Q Ring -->
+                      <path d="M 16 46 A 34 34 0 0 1 46 16" stroke="#3b82f6" stroke-width="11" stroke-linecap="butt" />
+                      <path d="M 54 16 A 34 34 0 0 1 84 46" stroke="#f4535c" stroke-width="11" stroke-linecap="butt" />
+                      <path d="M 46 84 A 34 34 0 0 1 16 54" stroke="#10b981" stroke-width="11" stroke-linecap="butt" />
+                      <path d="M 84 54 A 34 34 0 0 1 54 84" stroke="#f59e0b" stroke-width="11" stroke-linecap="butt" />
+                      <!-- Q Diagonal Pen/Tail Bar -->
+                      <g transform="rotate(45 73 73)">
+                        <rect x="57" y="67" width="32" height="12" rx="2.5" fill="#0c1220" />
+                        <rect x="60" y="69.5" width="26" height="7" rx="1.5" fill="#FFFFFF" />
+                        <polygon points="86,69.5 91,73 86,76.5" fill="#cbd5e1" />
+                      </g>
+                      <!-- Layered Translucent Sheets -->
+                      <rect x="33" y="34" width="26" height="32" rx="4" transform="rotate(-10 46 50)" fill="#93c5fd" fill-opacity="0.35" />
+                      <rect x="41" y="34" width="26" height="32" rx="4" transform="rotate(10 54 50)" fill="#cbd5e1" fill-opacity="0.45" />
+                      <!-- Solid White Folded Document -->
+                      <path d="M 38 33 H 54 L 62 41 V 64 C 62 66.2 60.2 68 58 68 H 38 C 35.8 68 34 66.2 34 64 V 37 C 34 34.8 35.8 33 38 33 Z" fill="#FFFFFF" />
+                      <path d="M 54 33 V 39 C 54 40.1 54.9 41 56 41 H 62 Z" fill="#cbd5e1" />
+                      <!-- Three Dark Text Lines -->
+                      <rect x="40" y="46" width="16" height="3" rx="1.5" fill="#0c1220" />
+                      <rect x="40" y="52.5" width="16" height="3" rx="1.5" fill="#0c1220" />
+                      <rect x="40" y="59" width="10" height="3" rx="1.5" fill="#0c1220" />
+                    </svg>
                   </div>
                   <div>
                     <div class="text-sm font-bold text-white" data-i18n="mockup.title">Qirtasio — قرطاسيو</div>
@@ -455,14 +478,35 @@
         </div>
 
         <!-- Apps Grid -->
-        <div id="appsGrid" class="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-          <!-- Featured App #1: Office Pro (Android - Available) -->
+        <div id="appsGrid" class="mx-auto grid max-w-5xl gap-6 md:grid-cols-2">
+          <!-- Featured App #1: Qirtasio (Android - Available) -->
           <article class="app-card glass-card reveal flex flex-col justify-between rounded-3xl p-6" data-category="android">
             <div>
               <div class="mb-5 flex items-start justify-between gap-3">
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400/20 to-blue-600/30 border border-cyan-400/30 text-cyan-300">
-                  <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z" />
+                <div class="flex h-14 w-14 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-700/70 bg-[#0c1220] shadow-lg shadow-blue-500/10">
+                  <svg class="h-14 w-14" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Qirtasio App Icon">
+                    <rect width="100" height="100" rx="22" fill="#0c1220" />
+                    <!-- Segmented Q Ring -->
+                    <path d="M 16 46 A 34 34 0 0 1 46 16" stroke="#3b82f6" stroke-width="11" stroke-linecap="butt" />
+                    <path d="M 54 16 A 34 34 0 0 1 84 46" stroke="#f4535c" stroke-width="11" stroke-linecap="butt" />
+                    <path d="M 46 84 A 34 34 0 0 1 16 54" stroke="#10b981" stroke-width="11" stroke-linecap="butt" />
+                    <path d="M 84 54 A 34 34 0 0 1 54 84" stroke="#f59e0b" stroke-width="11" stroke-linecap="butt" />
+                    <!-- Q Diagonal Pen/Tail Bar -->
+                    <g transform="rotate(45 73 73)">
+                      <rect x="57" y="67" width="32" height="12" rx="2.5" fill="#0c1220" />
+                      <rect x="60" y="69.5" width="26" height="7" rx="1.5" fill="#FFFFFF" />
+                      <polygon points="86,69.5 91,73 86,76.5" fill="#cbd5e1" />
+                    </g>
+                    <!-- Layered Translucent Sheets -->
+                    <rect x="33" y="34" width="26" height="32" rx="4" transform="rotate(-10 46 50)" fill="#93c5fd" fill-opacity="0.35" />
+                    <rect x="41" y="34" width="26" height="32" rx="4" transform="rotate(10 54 50)" fill="#cbd5e1" fill-opacity="0.45" />
+                    <!-- Solid White Folded Document -->
+                    <path d="M 38 33 H 54 L 62 41 V 64 C 62 66.2 60.2 68 58 68 H 38 C 35.8 68 34 66.2 34 64 V 37 C 34 34.8 35.8 33 38 33 Z" fill="#FFFFFF" />
+                    <path d="M 54 33 V 39 C 54 40.1 54.9 41 56 41 H 62 Z" fill="#cbd5e1" />
+                    <!-- Three Dark Text Lines -->
+                    <rect x="40" y="46" width="16" height="3" rx="1.5" fill="#0c1220" />
+                    <rect x="40" y="52.5" width="16" height="3" rx="1.5" fill="#0c1220" />
+                    <rect x="40" y="59" width="10" height="3" rx="1.5" fill="#0c1220" />
                   </svg>
                 </div>
                 <span class="inline-flex items-center gap-1.5 rounded-full border border-emerald-400/30 bg-emerald-500/10 px-3 py-1 text-[11px] font-bold text-emerald-400">
@@ -553,45 +597,6 @@
               data-i18n="app2.notifyBtn"
             >
               احجز إشعار عند الإطلاق
-            </a>
-          </article>
-
-          <!-- Upcoming App #3: Student & Dev Utilities -->
-          <article class="app-card glass-card reveal flex flex-col justify-between rounded-3xl p-6" data-category="android">
-            <div>
-              <div class="mb-5 flex items-start justify-between gap-3">
-                <div class="flex h-14 w-14 items-center justify-center rounded-2xl bg-gradient-to-br from-cyan-400/15 to-teal-500/20 border border-cyan-400/25 text-cyan-300">
-                  <svg class="h-7 w-7" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
-                    <path stroke-linecap="round" stroke-linejoin="round" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
-                  </svg>
-                </div>
-                <span class="rounded-full border border-amber-400/30 bg-amber-500/10 px-3 py-1 text-[11px] font-bold text-amber-300" data-i18n="app3.status">
-                  قيد التطوير • Android
-                </span>
-              </div>
-
-              <h3 class="mb-2 text-xl font-extrabold text-white" data-i18n="app3.title">
-                أدوات المطورين والطلبة
-              </h3>
-              <p class="mb-4 text-sm leading-relaxed text-slate-300" data-i18n="app3.desc">
-                مجموعة أدوات سريعة وخفيفة للطلبة والمبرمجين: مسح المستندات بالكاميرا، تنسيق الأكواد، ومختصرات دراسية في تطبيق واحد بدون تعقيد.
-              </p>
-
-              <div class="mb-6 flex flex-wrap gap-1.5">
-                <span class="rounded-lg border border-slate-700/70 bg-navy-950/70 px-2.5 py-1 font-english text-[11px] font-semibold text-slate-300">QR & Scan</span>
-                <span class="rounded-lg border border-slate-700/70 bg-navy-950/70 px-2.5 py-1 font-english text-[11px] font-semibold text-slate-300">Code Utils</span>
-                <span class="rounded-lg border border-slate-700/70 bg-navy-950/70 px-2.5 py-1 font-english text-[11px] font-semibold text-slate-300">Offline</span>
-              </div>
-            </div>
-
-            <a
-              href="https://wa.me/201206013180?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20Kovranex%D8%8C%20%D8%B9%D9%86%D8%AF%D9%8A%20%D8%A7%D9%82%D8%AA%D8%B1%D8%A7%D8%AD%20%D9%84%D8%A3%D8%AF%D9%88%D8%A7%D8%AA%20%D8%A7%D9%84%D8%B7%D9%84%D8%A8%D8%A9%20%D9%88%D8%A7%D9%84%D9%85%D8%B7%D9%88%D8%B1%D9%8A%D9%86"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex w-full items-center justify-center rounded-xl border border-slate-700 bg-navy-950/70 px-4 py-2.5 text-xs font-bold text-slate-200 transition hover:border-cyan-400/60 hover:text-white"
-              data-i18n="app3.suggestBtn"
-            >
-              اقترح ميزة جديدة
             </a>
           </article>
         </div>
@@ -777,11 +782,39 @@
 
     <div class="relative z-10 w-full max-w-lg overflow-hidden rounded-3xl border border-cyan-400/35 bg-navy-900 p-6 shadow-2xl sm:p-7">
       <div class="mb-5 flex items-start justify-between gap-4 border-b border-slate-800 pb-4">
-        <div>
-          <span class="mb-1 inline-block font-english text-[11px] font-bold text-cyan-400">Android • v1.0</span>
-          <h3 id="modalTitle" class="text-xl font-extrabold text-white" data-i18n="modal.title">
-            Qirtasio — قرطاسيو
-          </h3>
+        <div class="flex items-center gap-3.5">
+          <div class="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-slate-700/70 bg-[#0c1220] shadow-md">
+            <svg class="h-12 w-12" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect width="100" height="100" rx="22" fill="#0c1220" />
+              <!-- Segmented Q Ring -->
+              <path d="M 16 46 A 34 34 0 0 1 46 16" stroke="#3b82f6" stroke-width="11" stroke-linecap="butt" />
+              <path d="M 54 16 A 34 34 0 0 1 84 46" stroke="#f4535c" stroke-width="11" stroke-linecap="butt" />
+              <path d="M 46 84 A 34 34 0 0 1 16 54" stroke="#10b981" stroke-width="11" stroke-linecap="butt" />
+              <path d="M 84 54 A 34 34 0 0 1 54 84" stroke="#f59e0b" stroke-width="11" stroke-linecap="butt" />
+              <!-- Q Diagonal Pen/Tail Bar -->
+              <g transform="rotate(45 73 73)">
+                <rect x="57" y="67" width="32" height="12" rx="2.5" fill="#0c1220" />
+                <rect x="60" y="69.5" width="26" height="7" rx="1.5" fill="#FFFFFF" />
+                <polygon points="86,69.5 91,73 86,76.5" fill="#cbd5e1" />
+              </g>
+              <!-- Layered Translucent Sheets -->
+              <rect x="33" y="34" width="26" height="32" rx="4" transform="rotate(-10 46 50)" fill="#93c5fd" fill-opacity="0.35" />
+              <rect x="41" y="34" width="26" height="32" rx="4" transform="rotate(10 54 50)" fill="#cbd5e1" fill-opacity="0.45" />
+              <!-- Solid White Folded Document -->
+              <path d="M 38 33 H 54 L 62 41 V 64 C 62 66.2 60.2 68 58 68 H 38 C 35.8 68 34 66.2 34 64 V 37 C 34 34.8 35.8 33 38 33 Z" fill="#FFFFFF" />
+              <path d="M 54 33 V 39 C 54 40.1 54.9 41 56 41 H 62 Z" fill="#cbd5e1" />
+              <!-- Three Dark Text Lines -->
+              <rect x="40" y="46" width="16" height="3" rx="1.5" fill="#0c1220" />
+              <rect x="40" y="52.5" width="16" height="3" rx="1.5" fill="#0c1220" />
+              <rect x="40" y="59" width="10" height="3" rx="1.5" fill="#0c1220" />
+            </svg>
+          </div>
+          <div>
+            <span class="mb-1 inline-block font-english text-[11px] font-bold text-cyan-400">Android • v1.0</span>
+            <h3 id="modalTitle" class="text-xl font-extrabold text-white" data-i18n="modal.title">
+              Qirtasio — قرطاسيو
+            </h3>
+          </div>
         </div>
         <button
           id="closeOfficeModal"
@@ -888,10 +921,6 @@
         'app2.status': 'قريباً • Windows PC',
         'app2.desc': 'حزمة أدوات إنتاجية متكاملة لنظام Windows تساعدك على تنظيم ملفاتك، تحويل الصيغ بكميات كبيرة، وأتمتة المهام اليومية بسرعة فائقة.',
         'app2.notifyBtn': 'احجز إشعار عند الإطلاق',
-        'app3.status': 'قيد التطوير • Android',
-        'app3.title': 'أدوات المطورين والطلبة',
-        'app3.desc': 'مجموعة أدوات سريعة وخفيفة للطلبة والمبرمجين: مسح المستندات بالكاميرا، تنسيق الأكواد، ومختصرات دراسية في تطبيق واحد بدون تعقيد.',
-        'app3.suggestBtn': 'اقترح ميزة جديدة',
         'features.eyebrow': 'لماذا Kovranex؟',
         'features.title': 'مصممة لتكون سريعة، آمنة، وسهلة',
         'f1.title': 'سرعة وأداء عالي',
@@ -952,10 +981,6 @@
         'app2.status': 'Coming Soon • Windows PC',
         'app2.desc': 'An all-in-one productivity suite for Windows to organize files, batch-convert formats, and automate daily workflows.',
         'app2.notifyBtn': 'Get Launch Notification',
-        'app3.status': 'In Development • Android',
-        'app3.title': 'Student & Dev Utilities',
-        'app3.desc': 'Lightweight everyday tools for students and developers: camera scanning, code formatting, and quick study utilities.',
-        'app3.suggestBtn': 'Suggest a Feature',
         'features.eyebrow': 'Why Kovranex?',
         'features.title': 'Built to be fast, safe, and effortless',
         'f1.title': 'High Speed & Performance',
